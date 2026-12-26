@@ -1,0 +1,32 @@
+ARACHNID — projeto Android WebView (protótipo)
+
+O QUE É
+Este projeto empacota o protótipo HTML/Three.js atual dentro de um aplicativo Android simples.
+O jogo continua sendo o protótipo de navegador; isso NÃO adiciona ainda as novas mecânicas
+(esconderijos, casas completas, espécies adicionais ou multiplayer).
+
+COMO GERAR O APK PELO GITHUB ACTIONS
+1. No GitHub, crie um repositório vazio chamado ARACHNID.
+2. Envie TODOS os arquivos e pastas deste ZIP para a raiz do repositório.
+3. Abra a aba Actions do repositório.
+4. Se necessário, habilite Actions para o repositório.
+5. Selecione "Build ARACHNID APK" e toque em "Run workflow".
+6. Aguarde o trabalho terminar.
+7. Abra a execução concluída, vá até Artifacts e baixe "ARACHNID-debug-APK".
+8. Extraia o ZIP baixado; dentro estará app-debug.apk.
+9. Transfira o APK para o Android e instale. O Android pode pedir autorização para instalar
+   apps dessa origem; só instale o APK que você mesmo gerou no seu repositório.
+
+REQUISITOS
+- O build é feito em um runner Linux na nuvem pelo GitHub Actions.
+- Não é necessário ter Unity nem Android Studio no celular para esta etapa.
+- É necessário uma conta GitHub e conexão com a internet.
+- O APK gerado é de depuração (debug), para teste, não é uma versão de loja.
+
+OBSERVAÇÕES IMPORTANTES
+- A primeira abertura precisa de internet porque o protótipo carrega Three.js por CDN.
+- Os modelos 3D estão incluídos no HTML local do app.
+- O projeto usa WebView; não é uma conversão para Unity.
+- O jogo ainda é experimental e não foi testado neste Samsung Galaxy A06.
+- A compilação em nuvem pode falhar por mudanças futuras nas ferramentas Android; se isso ocorrer,
+  envie a mensagem de erro para correção.
